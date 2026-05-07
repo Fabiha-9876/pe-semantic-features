@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+missfont.log
+
+# downloaded sample corpora — rebuild from manifests
+extracted/
+zips/
+benign_samples/
+malware_samples/
+
+# OS
+.DS_Store
+Thumbs.db

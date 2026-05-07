@@ -1,0 +1,171 @@
+{
+  "joint_distribution": {
+    "crosstab": {
+      "benign": {
+        "0.0": 20,
+        "Console": 553,
+        "EFI runtime": 0,
+        "GUI": 579,
+        "Native": 0,
+        "Total": 1152
+      },
+      "malware": {
+        "0.0": 0,
+        "Console": 72,
+        "EFI runtime": 1,
+        "GUI": 1178,
+        "Native": 12,
+        "Total": 1263
+      },
+      "Total": {
+        "0.0": 20,
+        "Console": 625,
+        "EFI runtime": 1,
+        "GUI": 1757,
+        "Native": 12,
+        "Total": 2415
+      }
+    },
+    "p_malware_given_subsystem": {
+      "0.0": 0.0,
+      "Console": 0.1152,
+      "EFI runtime": 1.0,
+      "GUI": 0.6705,
+      "Native": 1.0,
+      "Total": 0.523
+    }
+  },
+  "benign_subsystem_by_source": {
+    "0.0": {
+      "sysinternals": 20,
+      "third_party": 0
+    },
+    "2.0": {
+      "sysinternals": 564,
+      "third_party": 15
+    },
+    "3.0": {
+      "sysinternals": 546,
+      "third_party": 7
+    }
+  },
+  "subsystem_only": {
+    "accuracy_mean": 0.7300207039337474,
+    "accuracy_std": 0.016386218581705515,
+    "f1_mean": 0.7850001204004535,
+    "f1_std": 0.012333210182029125
+  },
+  "drop_subsystem": {
+    "accuracy_mean": 0.982608695652174,
+    "accuracy_std": 0.005003331666084701,
+    "f1_mean": 0.9833455629144764,
+    "f1_std": 0.004784902349018699,
+    "top10_features": [
+      [
+        "checksum_valid",
+        0.16118441244699433
+      ],
+      [
+        "timestamp",
+        0.11656638036014877
+      ],
+      [
+        "import_density",
+        0.08039956666105105
+      ],
+      [
+        "file_entropy",
+        0.06567868971680564
+      ],
+      [
+        "overlay_size",
+        0.05742894402470804
+      ],
+      [
+        "size_of_image",
+        0.05214717948037012
+      ],
+      [
+        "max_section_entropy",
+        0.04558958617393468
+      ],
+      [
+        "header_size_ratio",
+        0.03249961727315326
+      ],
+      [
+        "entropy_variance",
+        0.028443005819981042
+      ],
+      [
+        "num_high_entropy_sections",
+        0.02827333642986076
+      ]
+    ]
+  },
+  "all_features": {
+    "accuracy_mean": 0.9838509316770188,
+    "accuracy_std": 0.003562039448050783,
+    "f1_mean": 0.9845321141488554,
+    "f1_std": 0.0034416087097981387,
+    "subsystem_importance": 0.042304619183126294
+  },
+  "holdout_sysinternals": {
+    "n_third_party_benign": 22,
+    "accuracy_mean": 0.9953307392996109,
+    "accuracy_std": 0.00381243539732789,
+    "f1_mean": 0.9976346615491811,
+    "f1_std": 0.0019233677755539364,
+    "subsystem_importance": 0.008435359091413479,
+    "top5_features": [
+      [
+        "overlay_size",
+        0.10004960108705581
+      ],
+      [
+        "entropy_variance",
+        0.057952847797714604
+      ],
+      [
+        "size_of_code",
+        0.05505703427501766
+      ],
+      [
+        "size_of_image",
+        0.04791503342529193
+      ],
+      [
+        "entry_point",
+        0.04584313805626415
+      ]
+    ],
+    "third_party_benign_subsystem": {
+      "2.0": 15,
+      "3.0": 7
+    }
+  },
+  "per_subsystem": {
+    "0": {
+      "n_malware": 0,
+      "n_benign": 20
+    },
+    "1": {
+      "n_malware": 12,
+      "n_benign": 0
+    },
+    "2": {
+      "n_malware": 1178,
+      "n_benign": 579,
+      "accuracy": 0.9806488332384746,
+      "malware_precision": 0.9855687606112055,
+      "malware_recall": 0.9855687606112055
+    },
+    "3": {
+      "n_malware": 72,
+      "n_benign": 553,
+      "accuracy": 0.9936,
+      "malware_precision": 0.9857142857142858,
+      "malware_recall": 0.9583333333333334
+    }
+  }
+}

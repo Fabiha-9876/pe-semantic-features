@@ -1,0 +1,22 @@
+{
+  "n_files": 1430,
+  "pefile_version": "2024.8.26",
+  "lief_version": "0.17.3-03aca30b",
+  "pefile": {
+    "label": "pefile",
+    "ok": 1430,
+    "err": 0,
+    "total_seconds": 669.0318810741883,
+    "avg_ms_per_file": 467.8544622896422,
+    "throughput_fps": 2.137416826391011
+  },
+  "lief": {
+    "label": "lief",
+    "ok": 1430,
+    "err": 0,
+    "total_seconds": 14.913280468434095,
+    "avg_ms_per_file": 10.428867460443422,
+    "throughput_fps": 95.88768903171784
+  },
+  "lief_speedup_over_pefile": 44.86148319213078
+}
