@@ -13,7 +13,7 @@ relative importance of these features changes substantially when the benign
 corpus is diversified — a finding that calls into question rankings reported
 on malware-only or single-source benign data.
 
-The 6-page camera-ready PDF is in [`paper/research_paper.pdf`](paper/research_paper.pdf).
+The 6-page camera-ready PDF is in [`paper/Semantic Feature Extraction from PE Headers for Machine Learning Based Malware Classification.pdf`](paper/Semantic%20Feature%20Extraction%20from%20PE%20Headers%20for%20Machine%20Learning%20Based%20Malware%20Classification.pdf).
 
 ## Repository layout
 
@@ -46,7 +46,8 @@ results/                        # extracted features + experiment outputs
   *.csv                         # tables 2 / 3 / 4 source data
 
 paper/
-  research_paper.pdf            # 6-page SECRYPT 2026 camera-ready
+  Semantic Feature Extraction from PE Headers for Machine Learning Based Malware Classification.pdf
+                                # 6-page SECRYPT 2026 camera-ready
 ```
 
 ## Data sources
